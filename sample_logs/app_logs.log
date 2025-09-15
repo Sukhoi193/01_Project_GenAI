@@ -1,0 +1,5 @@
+2025-09-12 12:00:01 Application XYZ started successfully
+2025-09-12 12:05:22 Error: Unable to connect to database
+2025-09-12 12:10:45 Warning: High memory usage detected
+2025-09-12 12:15:30 Failed login attempt from IP 10.0.0.12
+2025-09-12 12:20:10 User service ABC restarted successfully
